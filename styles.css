@@ -100,6 +100,31 @@ h1 [lang="zh-Hans"], h1[lang="zh-Hans"], h3[lang="zh-Hans"], h4[lang="zh-Hans"] 
 .webinar h2 { color: var(--ink); margin-block: .33rem .45rem; font-size: clamp(1.65rem, 4vw, 2.15rem); }
 .webinar h2 a { color: inherit; text-decoration-color: var(--teal); }
 
+.home-grants { padding-block: 1.45rem 2.5rem; border-block-start: 1px solid var(--line); }
+.heading-new { color: var(--accent-red); font-style: italic; }
+.home-grant-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-block: 1px solid var(--line); }
+.home-grant-card { padding-block: 1.35rem; padding-inline: 0 1.45rem; min-inline-size: 0; }
+.home-grant-card:nth-child(even) { padding-inline: 1.45rem 0; border-inline-start: 1px solid var(--line); }
+.home-grant-card:nth-child(n + 3) { border-block-start: 1px solid var(--line); }
+.home-grant-card .grant-title { font-family: var(--serif); font-size: clamp(1.18rem, 1.85vw, 1.44rem); font-weight: 400; line-height: 1.34; color: var(--ink); }
+.grant-zh { font-family: var(--han-sans); font-size: .88em; font-weight: 400; color: var(--muted); }
+.grant-meta { margin-block-start: .48rem; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+
+.lectures { padding-block: 1.45rem 4.35rem; border-block-start: 1px solid var(--line); }
+.lecture-list { display: grid; gap: 1.35rem; }
+.lecture-card { padding: 1.35rem clamp(1.25rem, 3.6vw, 2.15rem); background: var(--wash); border-inline-start: 3px solid var(--teal); }
+.lecture-card.has-photo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(9.5rem, 13rem); gap: 1.5rem; align-items: center; }
+.lecture-body { min-inline-size: 0; }
+.lecture-card .eyebrow { text-transform: none; letter-spacing: .04em; font-size: .82rem; }
+.lecture-card h3 { color: var(--ink); margin-block: .36rem .35rem; font-size: clamp(1.38rem, 2.6vw, 1.78rem); line-height: 1.24; }
+.lecture-zh { font-family: var(--han-sans); color: var(--muted); font-size: .95rem; line-height: 1.52; margin-block-start: .24rem; }
+.lecture-org { color: var(--muted); font-size: .94rem; line-height: 1.5; margin-block-start: .48rem; }
+.lecture-links { display: flex; flex-wrap: wrap; gap: .55rem .75rem; margin-block-start: .9rem; }
+.lecture-link { display: inline-flex; align-items: center; padding: .34rem .78rem; border: 1px solid var(--teal); border-radius: .25rem; background: var(--paper); color: var(--teal); font-size: .88rem; font-weight: 640; text-decoration: none; line-height: 1.3; }
+.lecture-link:hover { background: var(--teal); color: var(--paper); text-decoration: none; }
+.lecture-figure { margin: 0; border: 1px solid var(--line); background: var(--paper); overflow: hidden; }
+.lecture-figure img { inline-size: 100%; block-size: auto; display: block; }
+
 .page-head { padding-block: clamp(3rem, 8vw, 6.1rem) 2.05rem; }
 .page-head p { max-inline-size: 52ch; color: var(--muted); margin-block-start: .42rem; }
 .page-head a { font-size: .95em; }
@@ -182,11 +207,18 @@ h1 [lang="zh-Hans"], h1[lang="zh-Hans"], h3[lang="zh-Hans"], h4[lang="zh-Hans"] 
 .paper h3 sup { font-size: .57em; margin-inline-start: .1em; color: var(--teal); }
 .article-note { margin-block-start: .75rem; }
 
-.research-community { border-block-start: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 3.5rem; padding-block: 2.1rem 4.75rem; }
-.research-community h2 { font-size: clamp(1.8rem, 3.55vw, 2.55rem); margin-block-end: .65rem; }
-.research-community p, .grant-list { color: var(--muted); font-size: .97rem; }
-.grant-list { margin: 0; padding-inline-start: 1.05rem; }
-.grant-list li + li { margin-block-start: .55rem; }
+.research-community { border-block-start: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; padding-block: 2.3rem 4.75rem; }
+#grants { scroll-margin-block-start: 1.25rem; }
+.research-community > section + section { padding-block-start: 2.2rem; border-block-start: 1px solid var(--line); }
+.research-community h2 { font-size: clamp(1.8rem, 3.55vw, 2.55rem); margin-block-end: 1rem; }
+.research-community > section > p { max-inline-size: 68ch; color: var(--muted); font-size: .98rem; line-height: 1.66; }
+.grant-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-block: 1px solid var(--line); color: var(--muted); font-size: .97rem; }
+.grant-item { padding-block: 1.25rem; padding-inline: 0 1.45rem; min-inline-size: 0; }
+.grant-item:nth-child(even) { padding-inline: 1.45rem 0; border-inline-start: 1px solid var(--line); }
+.grant-item:nth-child(n + 3) { border-block-start: 1px solid var(--line); }
+.grant-item .grant-title { color: var(--ink); font-size: 1rem; line-height: 1.48; }
+.grant-item .grant-title strong { font-weight: 640; }
+.grant-item .grant-meta { margin-block-start: .32rem; font-size: .89rem; }
 
 .teaching-programs { margin-block-end: 5rem; border-block-end: 1px solid var(--line); }
 .teaching-program { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 2.7fr); align-items: baseline; gap: 1.5rem 2rem; padding-block: 1.6rem; border-block-start: 1px solid var(--line); }
@@ -249,9 +281,19 @@ h1 [lang="zh-Hans"], h1[lang="zh-Hans"], h3[lang="zh-Hans"], h4[lang="zh-Hans"] 
   .hero { display: flex; flex-direction: column; align-items: flex-start; padding-block: 1.45rem 1.55rem; gap: 1.3rem; }
   .portrait { inline-size: min(calc(100% - .75rem), 15rem); }
   .focus { padding-block: 1.25rem 2.25rem; }
-  .focus-list, .research-community { grid-template-columns: 1fr; }
+  .focus-list, .research-community, .home-grant-list, .grant-list { grid-template-columns: 1fr; }
   .focus-paper, .focus-paper:first-child, .focus-paper:last-child { padding-inline: 0; }
   .focus-paper + .focus-paper { border-inline-start: 0; border-block-start: 1px solid var(--line); }
+  .home-grants { padding-block: 1.25rem 2.15rem; }
+  .home-grant-card, .home-grant-card:nth-child(even) { padding-inline: 0; border-inline-start: 0; }
+  .home-grant-card + .home-grant-card { border-block-start: 1px solid var(--line); }
+  .research-community { gap: 2rem; padding-block: 1.9rem 3.5rem; }
+  .research-community > section + section { padding-block-start: 1.85rem; }
+  .grant-item, .grant-item:nth-child(even) { padding-inline: 0; border-inline-start: 0; }
+  .grant-item + .grant-item { border-block-start: 1px solid var(--line); }
+  .lectures { padding-block: 1.25rem 3.1rem; }
+  .lecture-card.has-photo { grid-template-columns: 1fr; gap: 1.05rem; }
+  .lecture-figure { max-inline-size: 16.5rem; }
   .teaching-program { grid-template-columns: 1fr; gap: .75rem; }
   .page-head { padding-block-start: 2.5rem; }
   .research-section { margin-block: 2.3rem 3.3rem; }
@@ -282,7 +324,7 @@ h1 [lang="zh-Hans"], h1[lang="zh-Hans"], h3[lang="zh-Hans"], h4[lang="zh-Hans"] 
   h3, .paper h4 { font-size: 12pt; break-after: avoid; }
   .hero { grid-template-columns: 1fr 9.5rem; padding-block: 0 1.2rem; gap: 1.5rem; }
   .portrait::after { display: none; }
-  .paper, .course, .focus-paper { break-inside: avoid-page; }
+  .paper, .course, .focus-paper, .home-grant-card, .grant-item, .lecture-card { break-inside: avoid-page; }
   .paper details::details-content { content-visibility: visible; display: block; }
   .paper details > .abstract { display: block !important; }
   .gallery-viewport { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; overflow: visible; border: 0; background: none; }
